@@ -1,0 +1,14 @@
+python-dotenv
+openai
+llama-index
+llama-index-embeddings-google-genai
+llama-index-llms-openai-like
+pypdf
+
+sounddevice
+soundfile
+
+# FastAPI + frontend (Project 3)
+fastapi
+uvicorn[standard]
+python-multipart
